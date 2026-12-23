@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trendora Deals — Les bons plans du moment</title>
+<meta name="description" content="Découvre une sélection de bons plans et promotions sur Trendora Deals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="logo">T</span><span>trendora<span class="pink"> deals</span></span></a>
+  <nav><a href="#offres">Les offres</a><a href="#apropos">À propos</a><a class="admin-link" href="admin.html">Espace admin</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">✨ LES BONS PLANS QUI FONT PLAISIR</span>
+    <h1>Les bonnes trouvailles,<br><em>au bon moment.</em></h1>
+    <p>Une sélection de produits et promotions repérés sur tes boutiques préférées.</p>
+    <a class="cta" href="#offres">Voir les bons plans <span>→</span></a>
+  </div>
+  <div class="hero-art"><div class="bubble b1">-30%</div><div class="bubble b2">TOP DEAL</div><div class="shopping">🛍️</div><div class="spark">✦</div></div>
+</section>
+<main>
+<section id="offres" class="offers">
+  <div class="section-head"><div><span class="eyebrow">SÉLECTION TRENDORA</span><h2>Les offres du moment</h2></div><span id="count" class="count"></span></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="Rechercher un produit…"><select id="merchant"><option value="">Tous les marchands</option><option>Amazon</option><option>AliExpress</option><option>Cdiscount</option><option>Temu</option></select><select id="category"><option value="">Toutes les catégories</option><option>Maison</option><option>Tech</option><option>Mode</option><option>Beauté</option><option>Loisirs</option></select></div>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>Aucune offre ne correspond à ta recherche.</p>
+</section>
+<section id="apropos" class="about"><div><span class="eyebrow">POURQUOI TRENDORA ?</span><h2>Moins chercher.<br><em>Mieux dénicher.</em></h2></div><p>Trendora rassemble des bons plans pour t'aider à repérer des produits intéressants. Les prix et disponibilités peuvent changer : vérifie toujours les conditions chez le marchand avant de commander.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="logo">T</span><span>trendora<span class="pink"> deals</span></span></a><p>© <span id="year"></span> Trendora Deals · Bons plans sélectionnés avec soin.</p><small>Certains liens peuvent être des liens affiliés : Trendora peut toucher une commission si tu achètes, sans frais supplémentaires pour toi.</small></footer>
+<script src="app.js"></script>
+</body></html>
